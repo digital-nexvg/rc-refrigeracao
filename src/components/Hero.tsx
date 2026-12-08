@@ -89,7 +89,7 @@ export function Hero() {
         </div>
         <div className="hero-visual">
           <div className="hero-image-wrap">
-            <img key={slide} src={selling ? '/images/condensadoras.jpg' : '/images/manutencao.jpg'} alt={selling ? 'Unidades externas de aparelhos de ar-condicionado' : 'Profissional trabalhando na manutenção de um aparelho de ar-condicionado'} fetchPriority={selling ? 'high' : 'auto'} />
+            <img key={slide} src={`${import.meta.env.BASE_URL}images/${selling ? 'condensadoras.jpg' : 'manutencao.jpg'}`} alt={selling ? 'Unidades externas de aparelhos de ar-condicionado' : 'Profissional trabalhando na manutenção de um aparelho de ar-condicionado'} fetchPriority={selling ? 'high' : 'auto'} />
             <span className="image-tag"><span /> {selling ? 'COMPRA DE EQUIPAMENTOS' : 'SERVIÇO TÉCNICO'}</span>
           </div>
           <div className="hero-note">

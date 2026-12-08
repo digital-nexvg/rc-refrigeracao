@@ -6,7 +6,7 @@ export function Maintenance() {
     <section className="section maintenance" id="manutencao">
       <div className="container maintenance-grid">
         <div className="maintenance-image">
-          <img src="/images/manutencao.jpg" alt="Manutenção de um equipamento de ar-condicionado" loading="lazy" />
+          <img src={`${import.meta.env.BASE_URL}images/manutencao.jpg`} alt="Manutenção de um equipamento de ar-condicionado" loading="lazy" />
           <span><Wrench size={19} /> SERVIÇO TÉCNICO</span>
         </div>
         <div className="maintenance-copy">

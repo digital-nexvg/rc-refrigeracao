@@ -1,9 +1,9 @@
 import { ArrowUpRight, Check, Clock3, Wrench } from 'lucide-react'
 
 const services = [
-  { number: '01', title: 'Ar-condicionado usado', description: 'Compramos aparelhos usados que ainda estão funcionando, oferecendo uma negociação prática e transparente.', image: '/images/aparelho-parede.jpg', alt: 'Aparelho de ar-condicionado instalado em uma parede', Icon: Check },
-  { number: '02', title: 'Aparelhos parados', description: 'Tem um equipamento guardado ou sem utilização? Avaliamos aparelhos antigos e parados.', image: '/images/condensadoras.jpg', alt: 'Unidades condensadoras de ar-condicionado', Icon: Clock3 },
-  { number: '03', title: 'Aparelhos quebrados', description: 'Compramos aparelhos com defeitos técnicos, problemas de funcionamento ou que não ligam.', image: '/images/aparelho-externo.jpg', alt: 'Unidade externa de ar-condicionado em uma fachada', Icon: Wrench },
+  { number: '01', title: 'Ar-condicionado usado', description: 'Compramos aparelhos usados que ainda estão funcionando, oferecendo uma negociação prática e transparente.', image: `${import.meta.env.BASE_URL}images/aparelho-parede.jpg`, alt: 'Aparelho de ar-condicionado instalado em uma parede', Icon: Check },
+  { number: '02', title: 'Aparelhos parados', description: 'Tem um equipamento guardado ou sem utilização? Avaliamos aparelhos antigos e parados.', image: `${import.meta.env.BASE_URL}images/condensadoras.jpg`, alt: 'Unidades condensadoras de ar-condicionado', Icon: Clock3 },
+  { number: '03', title: 'Aparelhos quebrados', description: 'Compramos aparelhos com defeitos técnicos, problemas de funcionamento ou que não ligam.', image: `${import.meta.env.BASE_URL}images/aparelho-externo.jpg`, alt: 'Unidade externa de ar-condicionado em uma fachada', Icon: Wrench },
 ]
 
 export function ServiceCards() {
