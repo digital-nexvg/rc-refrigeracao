@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Menu, X } from 'lucide-react'
 import { ContactLink, WhatsAppIcon } from './Contact'
+import logoImage from '../../images/logo.jpg'
 
 const links = [
   ['Início', '#inicio'],
@@ -13,8 +14,7 @@ const links = [
 export function Logo({ light = false }: { light?: boolean }) {
   return (
     <a href="#inicio" className={`logo ${light ? 'logo-light' : ''}`} aria-label="RC Refrigeração - início">
-      <span className="logo-mark">RC<span>.</span></span>
-      <span className="logo-words">RC <strong>REFRIGERAÇÃO</strong><small>COMPRA E MANUTENÇÃO</small></span>
+      <img className="logo-image" src={logoImage} alt="" />
     </a>
   )
 }

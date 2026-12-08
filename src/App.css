@@ -2,12 +2,8 @@
 .section { padding: 120px 0; }
 .site-header { background: #fff; position: relative; z-index: 20; }
 .header-inner { min-height: 92px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
-.logo { display: inline-flex; align-items: center; gap: 10px; color: #142b3b; flex-shrink: 0; }
-.logo-mark { font: 800 29px/1 Manrope, sans-serif; letter-spacing: -3px; border-right: 1px solid #d6dcdf; padding-right: 12px; }
-.logo-mark span { color: #e5a13a; }
-.logo-words { display: flex; flex-direction: column; font: 800 12px/1.1 Manrope, sans-serif; letter-spacing: .03em; }
-.logo-words strong { font-weight: 800; }
-.logo-words small { margin-top: 5px; font: 700 7px/1 'DM Sans', sans-serif; letter-spacing: .12em; color: #8a969d; }
+.logo { display: inline-flex; align-items: center; flex-shrink: 0; }
+.logo-image { display: block; width: min(230px, 42vw); height: auto; }
 .main-nav { display: flex; align-items: center; gap: 34px; }
 .main-nav > a:not(.button) { color: #465660; font-size: 13px; font-weight: 600; transition: color .2s; }
 .main-nav > a:not(.button):hover { color: #bd7d1b; }
@@ -134,7 +130,6 @@ h1 em, h2 em { font-style: normal; color: #75858b; }
 .footer { background: #102431; color: #a1b0b6; padding: 65px 0 24px; }
 .footer-grid { display: grid; grid-template-columns: 1.6fr .8fr 1.2fr 1fr; gap: 45px; padding-bottom: 58px; }
 .logo-light { color: #fff; }
-.logo-light .logo-mark { border-color: #49606a; }
 .footer-about p { max-width: 245px; }
 .footer h2 { font: 700 10px/1 'DM Sans', sans-serif; letter-spacing: .13em; color: #eef3f1; margin-bottom: 22px; }
 .footer p, .footer-grid > div > a:not(.logo) { font-size: 12px; line-height: 1.8; }
@@ -192,7 +187,6 @@ h1 em, h2 em { font-style: normal; color: #75858b; }
 }
 @media (max-width: 600px) {
   .container { width: calc(100% - 40px); }
-  .logo-mark { font-size: 27px; }
   .hero-grid { display: flex; flex-direction: column; align-items: stretch; gap: 42px; padding-top: 48px; padding-bottom: 40px; }
   .eyebrow { font-size: 9px; gap: 7px; letter-spacing: .1em; }
   h1 { font-size: clamp(39px, 10.7vw, 55px); margin-top: 22px; }
