@@ -1,15 +1,13 @@
 import { useContext } from 'react'
 import type { ReactNode } from 'react'
 import { ContactContext } from './contact-context'
+import { phone, validPhone } from './contact-config'
 
 const messages = {
   venda: 'Olá! Tenho um aparelho de ar-condicionado que gostaria de vender. Gostaria de saber como funciona a avaliação.',
   manutencao: 'Olá! Gostaria de saber mais sobre o serviço de manutenção de ar-condicionado.',
   geral: 'Olá! Gostaria de saber mais sobre os serviços da RC Refrigeração.',
 }
-const phone = import.meta.env.VITE_WHATSAPP_NUMBER?.trim() ?? ''
-const validPhone = /^[1-9]\d{10,14}$/.test(phone)
-
 type ContactLinkProps = {
   children: ReactNode
   className: string

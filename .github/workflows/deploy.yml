@@ -27,7 +27,6 @@ jobs:
       - run: npm run build -- --base=/rc-refrigeracao/
         env:
           VITE_SITE_URL: https://digital-nexvg.github.io/rc-refrigeracao/
-          VITE_WHATSAPP_NUMBER: ${{ vars.VITE_WHATSAPP_NUMBER }}
           VITE_GTM_ID: ${{ vars.VITE_GTM_ID }}
       - uses: actions/upload-pages-artifact@v3
         with:
