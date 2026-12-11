@@ -4,7 +4,7 @@ import { ContactContext } from './contact-context'
 import { phone, validPhone } from './contact-config'
 
 const messages = {
-  venda: 'Olá! Tenho um aparelho de ar-condicionado que gostaria de vender. Gostaria de saber como funciona a avaliação.',
+  venda: 'Olá, vim pelo google e gostaria de vender meu ar condicionado.',
   manutencao: 'Olá! Gostaria de saber mais sobre o serviço de manutenção de ar-condicionado.',
   geral: 'Olá! Gostaria de saber mais sobre os serviços da RC Refrigeração.',
 }
